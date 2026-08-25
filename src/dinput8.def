@@ -1,0 +1,18 @@
+; Export forwarders for the dinput8.dll proxy.
+;
+; Every genuine DirectInput8 entry point is forwarded to "dinput8_real.dll",
+; which is a verbatim copy of C:\Windows\System32\dinput8.dll placed next to us
+; by install.ps1. This keeps the game's input working while our DllMain does the
+; CPU-count hooking.
+;
+; NOTE: no "LIBRARY" line on purpose -- both the MSVC linker (/DEF) and the
+; MinGW/GNU linker accept an EXPORTS-only module-definition file, and omitting
+; LIBRARY avoids a hard-coded internal module name.
+
+EXPORTS
+    DirectInput8Create  = dinput8_real.DirectInput8Create
+    DllCanUnloadNow     = dinput8_real.DllCanUnloadNow
+    DllGetClassObject   = dinput8_real.DllGetClassObject
+    DllRegisterServer   = dinput8_real.DllRegisterServer
+    DllUnregisterServer = dinput8_real.DllUnregisterServer
+    GetdfDIJoystick     = dinput8_real.GetdfDIJoystick

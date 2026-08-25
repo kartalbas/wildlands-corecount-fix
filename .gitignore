@@ -1,0 +1,20 @@
+# Build output
+/build/
+*.dll
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.exp
+*.pdb
+*.ilk
+
+# Runtime log produced next to the installed DLL
+corespoof.log
+
+# Editor / IDE
+.vs/
+.vscode/
+*.user
+CMakeSettings.json
