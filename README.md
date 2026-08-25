@@ -76,6 +76,14 @@ DLL that hooks Win32 APIs. The existing Wildlands mod scene already loads
 
 ---
 
+## Prebuilt DLL
+
+A ready-to-use 64-bit build is committed at **`dist/dinput8.dll`** (produced with
+MinGW-w64 gcc 15.2 against MinHook). If you just want the fix, skip the build
+step and run `scripts\install.ps1` — it picks up `dist\dinput8.dll`
+automatically. The full build tree is also checked in under `build/` for
+reference.
+
 ## Build
 
 Requires **CMake 3.16+** and **either** the MSVC toolchain (Visual Studio /

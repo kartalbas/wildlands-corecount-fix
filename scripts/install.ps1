@@ -39,6 +39,7 @@ function Fail($msg) { Write-Host "ERROR: $msg" -ForegroundColor Red; exit 1 }
 if (-not $DllPath) {
     $repoRoot = Split-Path -Parent $PSScriptRoot
     $candidates = @(
+        (Join-Path $repoRoot "dist\dinput8.dll"),           # committed prebuilt (no compiler needed)
         (Join-Path $repoRoot "build\Release\dinput8.dll"),  # MSVC multi-config
         (Join-Path $repoRoot "build\dinput8.dll"),          # MinGW / single-config
         (Join-Path $repoRoot "build\src\dinput8.dll")

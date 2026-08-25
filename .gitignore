@@ -10,6 +10,10 @@
 *.pdb
 *.ilk
 
+# ...but DO ship the prebuilt proxy so users can install without a compiler.
+!dist/
+!dist/dinput8.dll
+
 # Runtime log produced next to the installed DLL
 corespoof.log
 

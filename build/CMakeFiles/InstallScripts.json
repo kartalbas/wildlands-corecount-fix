@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/repos/kartalbas/wildlands-corecount-fix/build/cmake_install.cmake",
+		"D:/repos/kartalbas/wildlands-corecount-fix/build/_deps/minhook-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

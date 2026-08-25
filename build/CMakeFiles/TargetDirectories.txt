@@ -1,0 +1,14 @@
+D:/repos/kartalbas/wildlands-corecount-fix/build/CMakeFiles/dinput8.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/CMakeFiles/edit_cache.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/CMakeFiles/rebuild_cache.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/CMakeFiles/list_install_components.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/CMakeFiles/install.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/CMakeFiles/install/local.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/CMakeFiles/install/strip.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/_deps/minhook-build/CMakeFiles/minhook.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/_deps/minhook-build/CMakeFiles/edit_cache.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/_deps/minhook-build/CMakeFiles/rebuild_cache.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/_deps/minhook-build/CMakeFiles/list_install_components.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/_deps/minhook-build/CMakeFiles/install.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/_deps/minhook-build/CMakeFiles/install/local.dir
+D:/repos/kartalbas/wildlands-corecount-fix/build/_deps/minhook-build/CMakeFiles/install/strip.dir

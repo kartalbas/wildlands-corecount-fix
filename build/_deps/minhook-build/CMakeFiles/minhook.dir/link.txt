@@ -1,0 +1,2 @@
+D:/bin/scoop/apps/gcc/current/bin/ar.exe qc minhook.x64.a CMakeFiles/minhook.dir/src/buffer.c.obj CMakeFiles/minhook.dir/src/hook.c.obj CMakeFiles/minhook.dir/src/trampoline.c.obj CMakeFiles/minhook.dir/src/hde/hde64.c.obj
+D:/bin/scoop/apps/gcc/current/bin/ranlib.exe minhook.x64.a
